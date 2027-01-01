@@ -1,0 +1,32 @@
+{
+  "version": "v0.1.0",
+  "date": "2027-01-01",
+  "status": "working conclusions / 阶段讨论意见",
+  "read": {
+    "zh": "FINDINGS.zh-CN.md",
+    "en": "FINDINGS.en.md"
+  },
+  "observation": "个人编排多路工作的颗粒度可能已接近总监，组织仍按直接执行者追问。源于研究者亲身观察，普遍性待查。",
+  "claim": "决策可压缩的信息与问责需还原的信息不同。谁补证、时限和证据认可决定成本落点。",
+  "roles": {
+    "I": "intention",
+    "W": "worker",
+    "C": "consumer (human or machine)",
+    "D": "resource distributor",
+    "R": "resource provider"
+  },
+  "approximations": [
+    "静态验收",
+    "动态跟踪",
+    "I/W 多群独立演进",
+    "I/W 相互塑造",
+    "C 反馈影响分配",
+    "D 学习分配、人与供给",
+    "供给自动化、观察建模行为"
+  ],
+  "test": "同等风险、业绩、时限和证据下，带人和带 Agent 者能否同样延时补证？比较资源决定、准备时间与漏错。",
+  "alternative": "事后生成的解释可能不可靠。可验证原始证据消除差异则支持证据质量解释。",
+  "open": "组织普遍性、预算影响和个人体验未定。3–5 年仅为规划窗口。AI 资源依赖不证明内生存续目标。",
+  "resume": "谁能让核验结果复用，谁支配省下的时间？",
+  "resume_en": "Who can make verification reusable, and who controls the time saved?"
+}

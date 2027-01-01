@@ -1,5 +1,7 @@
 # Agent Governance｜研究札记
 
+**v0.1.0 · 2027-01-01**　[阶段讨论意见](FINDINGS.zh-CN.md) · [Findings in English](FINDINGS.en.md) · [速读索引 / Quick reference](BRIEF.json)
+
 这里收录关于智能体治理的研究文章、阶段性判断和公开文献。每篇文章可以独立阅读。读者可以从文中的具体情境出发，沿着公开来源核对论据，也可以用反例检验判断的适用范围。
 
 ## 文章索引
